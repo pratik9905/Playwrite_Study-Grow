@@ -1,0 +1,55 @@
+{
+  "validUser": {
+    "username": "testuser",
+    "email": "testuser@example.com",
+    "password": "Test@12345",
+    "firstName": "Test",
+    "lastName": "User"
+  },
+  "invalidUser": {
+    "username": "",
+    "email": "invalid-email",
+    "password": "123",
+    "firstName": "",
+    "lastName": ""
+  },
+  "adminUser": {
+    "username": "admin",
+    "email": "admin@example.com",
+    "password": "Admin@12345",
+    "firstName": "Admin",
+    "lastName": "User"
+  },
+  "loginTestData": [
+    {
+      "scenario": "valid credentials",
+      "email": "testuser@example.com",
+      "password": "Test@12345",
+      "expectedResult": "success"
+    },
+    {
+      "scenario": "invalid email",
+      "email": "wrong@example.com",
+      "password": "Test@12345",
+      "expectedResult": "error"
+    },
+    {
+      "scenario": "invalid password",
+      "email": "testuser@example.com",
+      "password": "wrongpass",
+      "expectedResult": "error"
+    },
+    {
+      "scenario": "empty email",
+      "email": "",
+      "password": "Test@12345",
+      "expectedResult": "error"
+    },
+    {
+      "scenario": "empty password",
+      "email": "testuser@example.com",
+      "password": "",
+      "expectedResult": "error"
+    }
+  ]
+}

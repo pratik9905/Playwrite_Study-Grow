@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Blue Top",
+      "price": "Rs. 500",
+      "category": "Women > Tops"
+    },
+    {
+      "id": 2,
+      "name": "Men Tshirt",
+      "price": "Rs. 400",
+      "category": "Men > Tshirts"
+    },
+    {
+      "id": 3,
+      "name": "Sleeveless Dress",
+      "price": "Rs. 1000",
+      "category": "Women > Dress"
+    }
+  ],
+  "searchTerms": ["top", "tshirt", "dress", "jeans", "saree"]
+}

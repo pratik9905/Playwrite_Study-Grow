@@ -1,0 +1,38 @@
+{
+  "name": "playwright-sdet-framework",
+  "version": "1.0.0",
+  "description": "Complete Playwright + TypeScript SDET Interview Preparation Framework",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:parallel": "npx playwright test --workers=4",
+    "test:serial": "npx playwright test --workers=1",
+    "test:ui": "npx playwright test --ui",
+    "test:report": "npx playwright test --reporter=html",
+    "test:show-report": "npx playwright show-report reports/html-report",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:basics": "npx playwright test tests/01-basics/",
+    "test:api": "npx playwright test tests/08-api-testing/",
+    "test:advanced": "npx playwright test tests/10-advanced/",
+    "test:real-world": "npx playwright test tests/real-world-project/",
+    "test:trace": "npx playwright test --trace on",
+    "trace:show": "npx playwright show-trace"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^25.5.0",
+    "dotenv": "^16.4.0"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "sdet",
+    "automation",
+    "testing"
+  ],
+  "author": "SDET Framework",
+  "license": "MIT"
+}
